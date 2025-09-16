@@ -6,19 +6,88 @@
     <link rel="stylesheet" href="css/all.min.css" />
     <link rel="stylesheet" href="css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/index.css" />
-    <title>Get Meme</title>
+    <title>Currency Converter</title>
   </head>
-  <body class="bg-dark">
+  <body class="vh-100 d-flex flex-column">
+    <nav class="navbar bg-dark">
+      <div
+        class="container-fluid d-flex justify-content-around align-items-center p-2 gap-3"
+      >
+        <img
+          src="media/nav-banner.png"
+          alt="Logo"
+          width="100"
+          height="70"
+          class="d-inline-block align-text-top rounded-2"
+        />
+        <h1 class="text-warning fs-4 fw-bold">Currency Converter</h1>
+      </div>
+    </nav>
+
     <div
-      class="d-flex flex-column p-5 align-items-center vh-100 gap-3"
-      id="Main"
+      class="d-flex flex-column gap-2 p-3 rounded-3 justify-content-center align-items-center mt-5"
     >
-      <h1 class="text-decoration-underline text-danger">
-        Enter Number From 0 to 99
-      </h1>
-      <input type="text" class="bg-danger border-0 p-1 text-light" id="Input" />
-      <button class="btn btn-danger text-warning" id="btn">Show Meme</button>
-      <div class="text-center w-75" id="photoDiv"></div>
+      <div class="Main text-start w-75 border-2 p-5">
+        <h1 class="text-secondary">Amount</h1>
+        <div class="container d-flex justify-content-between">
+          <input
+            type="text"
+            class="bg-transparent border-0 text-primary w-75"
+            id="Input"
+            ;
+            placeholder="1 By Default"
+          />
+          <button
+            class="fa-solid fa-right-left text-primary border-0 bg-transparent fs-3"
+            id="revertBtn"
+          ></button>
+        </div>
+
+        <hr class="border-2 text-primary opacity-75" />
+        <div
+          class="d-flex flex-column gap-4 justify-content-center align-items-center mb-4"
+        >
+          <div
+            class="d-flex justify-content-center align-items-center w-100 gap-2"
+          >
+            <img
+              id="firstFlag"
+              src="https://flagsapi.com/AE/shiny/32.png"
+              width="32"
+            />
+
+            <select
+              name=""
+              id="firstCurrency"
+              class="bg-dark p-2 w-75 text-light"
+            ></select>
+          </div>
+
+          <div
+            class="d-flex justify-content-center align-items-center w-100 gap-2"
+          >
+            <img
+              id="secondFlag"
+              src="https://flagsapi.com/AE/shiny/32.png"
+              width="32"
+            />
+
+            <select
+              name=""
+              id="secondCurrency"
+              class="bg-dark p-2 w-75 text-light"
+            ></select>
+          </div>
+
+          <button class="btn gray text-light w-75" id="convertBtn">
+            Convert
+          </button>
+        </div>
+
+        <h1 class="text-light text-center" id="convertedCurrency">
+          1 AED = 1 AED
+        </h1>
+      </div>
     </div>
 
     <script src="js/bootstrap.bundle.min.js"></script>
